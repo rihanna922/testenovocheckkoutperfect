@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Perfect Pay</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .header {
+            background: #003466;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 64px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        Checkout Integrado
+    </div>
+
+    <iframe
+        src="https://go.perfectpay.com.br/PPU38CPU6C7"
+        allow="payment *">
+    </iframe>
+
+</body>
+</html>
